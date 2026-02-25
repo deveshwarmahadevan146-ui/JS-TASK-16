@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sessionStorage</title>
+  </head>
+  <body>
+    <script>
+      // Save value
+      sessionStorage.setItem("msg", "This is stored using Session Storage");
+
+      // Retrieve value
+      let value = sessionStorage.getItem("msg");
+
+      // Display value
+      document.write(value);
+    </script>
+  </body>
+</html>
